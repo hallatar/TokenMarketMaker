@@ -1,0 +1,15 @@
+{
+  "name": "mm-sim",
+  "version": "1.0.0",
+  "description": "Fully offline market maker simulator — no API keys, no exchange",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "fast": "node index.js --fast"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.5"
+  }
+}
